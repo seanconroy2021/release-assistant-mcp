@@ -2,22 +2,22 @@
 repos:
   - name: release-service
     url: https://github.com/konflux-ci/release-service
-    ref: 8e64d8b9300c0d0d776be0b6878d2a6881804ef2  # main
+    ref: 078bc645d468f48df8c6def18c47ed8f5e9b1f1a  # main
     description: Operator
 
   - name: internal-services
     url: https://github.com/konflux-ci/internal-services
-    ref: 8433aa980b755fec063dded9754aaa17304a1407  # main
+    ref: 3d37ec2d71327f7aa18f4280ee6372a3292e9600  # main
     description: Internal cluster controller
 
   - name: release-service-utils
     url: https://github.com/konflux-ci/release-service-utils
-    ref: 7a88c7253089fdce96eb669803877effd1d3e4b7  # main
+    ref: d3588d5cb7a8e8b71f7b23abbc6b9e6e25e66dc6  # main
     description: Base image with helper functions
 
   - name: release-service-collectors
     url: https://github.com/konflux-ci/release-service-collectors
-    ref: 42b76640aed9e136b9440d66d31c5354aa46946d  # main
+    ref: 15f130a406c550dd8ef6028ae53aeb9ab80ca7ce  # main
     description: Collector scripts
 
 catalog:
