@@ -2,7 +2,7 @@
 repos:
   - name: release-service
     url: https://github.com/konflux-ci/release-service
-    ref: 2a05d3254dddc26f58c22ab01537d8498a6fe434  # main
+    ref: 8d5d8fe380d13190af877882a595564770970463  # main
     description: Operator
 
   - name: internal-services
@@ -12,12 +12,12 @@ repos:
 
   - name: release-service-utils
     url: https://github.com/konflux-ci/release-service-utils
-    ref: 4c4ee1d19b307ea913d68f6b5f6b2e56be2fadd5  # main
+    ref: 3a2548c554282ec0707d6445e6c1ccd6300dac6e  # main
     description: Base image with helper functions
 
   - name: release-service-collectors
     url: https://github.com/konflux-ci/release-service-collectors
-    ref: 32c3704129901020ef845456cc7f95271fc67580  # main
+    ref: a3c7ced73bdc289e4db60fb1fb58a8b749bd2637  # main
     description: Collector scripts
 
 catalog:
@@ -27,13 +27,13 @@ catalog:
   environments:
     development:
       branch: development
-      ref: f12903a5a43d1ed8ad1a997e2495a60e8f0dd3d7  # development
+      ref: 9e7d378777ba53cf25df37cfe757dac2ef24d4e5  # development
     staging:
       branch: staging
-      ref: 0e3ee4b196520d416af9446ab977e8d338aab155  # staging
+      ref: 2cd065a18797f7e79486d01605f523c6037f663b  # staging
     production:
       branch: production
-      ref: fe179f7b403d85becddfab1d3cb2b181fbfc5180  # production
+      ref: efe32680f4b80468888fe4b894fe891e7d5b7b6d  # production
 
 docs:
   - name: releasing
