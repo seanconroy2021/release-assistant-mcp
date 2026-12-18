@@ -27,10 +27,10 @@ catalog:
   environments:
     development:
       branch: development
-      ref: f649bac41abfe2c9452822e37e18fc19fa442afe  # development
+      ref: 567919544061f7aa715bc9754ffd9215aae31c75  # development
     staging:
       branch: staging
-      ref: 7b6851cc3dba8bc6833af3c4f30bbdf295451fcb  # staging
+      ref: 3b63d11debb1eed31706f2c42d27b1a300541133  # staging
     production:
       branch: production
       ref: d7e790cb64d995d9ca71fc9c15b863cc6bd6b9b2  # production
